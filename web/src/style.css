@@ -66,6 +66,9 @@ body.ready .time { transform: translateX(-50%); }
 #meta { position: fixed; left: 20px; bottom: 16px; font-size: 11px; color: rgba(40,35,30,.75);
   background: rgba(255,255,255,.55); padding: 4px 9px; border-radius: 8px; max-width: max(280px, calc(50vw - 300px)); }
 #meta a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+/* the small © in the corner */
+#cr { position: fixed; left: 50%; bottom: 4px; transform: translateX(-50%); z-index: 1; font: 10px/1.2 Inter, sans-serif; color: rgba(40,35,30,.75); text-shadow: 0 0 3px rgba(255,255,255,.7); pointer-events: none; user-select: none; }
+body.night #cr { color: rgba(240,235,228,.75); text-shadow: 0 0 3px rgba(0,0,0,.7); }
 #fps { position: fixed; right: 20px; bottom: 16px; font: 500 11px Inter, monospace; color: rgba(40,35,30,.7);
   background: rgba(255,255,255,.55); padding: 4px 9px; border-radius: 8px; }
 #loading { position: fixed; inset: 0; display: grid; place-items: center; font-family: Fraunces, serif; font-size: 22px; color: var(--ink-soft); }
